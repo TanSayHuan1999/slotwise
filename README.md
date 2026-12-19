@@ -1,5 +1,9 @@
 # slotwise
 
+Two customers try to book the same appointment slot at the same second — most systems let both through.
+Double-booking is designed out of existence, not just hoped away.
+10 bookings fired at the same instant for one slot → exactly 1 succeeds.
+
 A multi-tenant appointment booking platform in **ASP.NET Core + EF Core +
 PostgreSQL**. Small businesses — clinics, salons, tuition centres — get a
 public booking page and an admin dashboard; customers pick a service, a
